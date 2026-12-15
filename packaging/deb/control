@@ -1,0 +1,19 @@
+Package: terminal-chess
+Version: __VERSION__
+Section: games
+Priority: optional
+Architecture: all
+Depends: python3 (>= 3.9), python3-blessed, stockfish
+Maintainer: Nevin Thomas
+Description: Chess game for the Linux terminal
+ Terminal Chess is a full chess game that runs entirely inside your
+ terminal. Play as White against the Stockfish engine (three strength
+ levels), or pass a flag for a local two-player game.
+ .
+ The board resizes to your terminal and shows both clocks, captured
+ pieces, material balance and a live move list. Play with the mouse,
+ the arrow keys + Enter, or by typing moves such as "e2e4".
+ .
+ Requires a Linux terminal with 256-color (or better) support for the
+ full experience; it degrades gracefully on smaller or plainer ones.
+Homepage: https://github.com/Nevin-Thomas1810/Terminal-game

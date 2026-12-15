@@ -1,0 +1,45 @@
+.TH TERMINAL-CHESS 1 "December 2026" "terminal-chess 1.0.0" "User Commands"
+.SH NAME
+terminal-chess \- chess in your Linux terminal
+.SH SYNOPSIS
+.B terminal-chess
+[\fIOPTIONS\fR]
+.SH DESCRIPTION
+.B terminal-chess
+is a chess game that runs entirely in the terminal. You play White
+against the Stockfish engine, with both clocks ticking, or use
+\fB\-\-no-ai\fR for a local two-player game.
+.PP
+Moves can be made three ways: click with the mouse, move the cursor
+with the arrow keys and press Enter/Space, or type algebraic squares
+such as \fBe2e4\fR. Press \fBu\fR to undo, \fBr\fR for a new game and
+\fBq\fR (or Ctrl-C) to quit. Promotions are chosen with q/r/b/n.
+.SH OPTIONS
+.TP
+.BR \-h ", " \-\-help
+Show the option summary and exit.
+.TP
+.B \-\-no-ai
+Local two-player mode; no engine is used.
+.TP
+.BI "\-\-level " LEVEL
+Stockfish strength: \fBeasy\fR, \fBnormal\fR (default) or \fBhard\fR.
+.TP
+.BI "\-\-minutes " N
+Minutes per player on the clock (default 5). Use 0 for unlimited time.
+.TP
+.BI "\-\-engine-time " SEC
+Seconds Stockfish may think per move; overrides \-\-level.
+.TP
+.BI "\-\-stockfish " PATH
+Path to the stockfish binary (searched for on PATH / /usr/games otherwise).
+.TP
+.B \-\-version
+Print the version and exit.
+.SH REQUIREMENTS
+Linux, Python 3.9+, a UTF-8 terminal, and (for the AI opponent) the
+Stockfish engine, e.g. \fBsudo apt install stockfish\fR.
+.SH SEE ALSO
+.BR stockfish (1)
+.SH AUTHOR
+Nevin Thomas and contributors. MIT licensed.
